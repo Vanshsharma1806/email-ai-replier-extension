@@ -1,0 +1,32 @@
+/* Custom AI Reply button */
+.ai-reply-button {
+    /* inherit Gmail button styles */
+    all: unset; /* remove any default browser styles */
+    display: inline-block;
+    padding: 0 12px;
+    height: 32px;
+    line-height: 32px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #202124;
+    background-color: #f1f3f4; /* Gmail button default */
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    user-select: none;
+}
+
+/* Prevent any hover effect */
+.ai-reply-button:hover {
+    background-color: #f1f3f4 !important; /* same as normal */
+    color: #202124 !important; /* same as normal */
+    box-shadow: none !important;
+}
+
+/* Optional: active/click effect same as normal */
+.ai-reply-button:active {
+    background-color: #f1f3f4 !important;
+    color: #202124 !important;
+    box-shadow: none !important;
+}
